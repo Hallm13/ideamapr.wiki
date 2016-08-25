@@ -22,7 +22,7 @@ it) is helpful here.
    ```
    heroku run rake db:migrate -a YOUR_APP_NAME
    ```
-1. After this completes, you have to set up a number of "secrets" on Heroku via the admin dashboard. Go to your app in Heroku, go to _Settings_, and click on _Reveal Config Vars_. Enter values for the following keys:
+1. After this completes, you have to set up a number of "secrets" on Heroku via the admin dashboard. Go to your app in Heroku, go to _Settings_, and click on _Reveal Config Vars_. Enter values for the following keys (use the values from the	`ideamapr-prod`	app if you are unsure of any of these):
   * **ADMIN_PASSWORD**:	this should be the password for	the admin user,	whose email is always `admin@ideamapr.com`
   * **GOOGLE_ANALYTICS_KEY**: the UA key from Google Analytics
   * **PROD_AWS_AKI**: Access Key Identifier for your AWS user
