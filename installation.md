@@ -11,8 +11,7 @@ This application uses an AWS bucket to store uploaded images. The bucket needs t
 The installation steps are:
 
 1. Clone the code locally and use the command line to situate yourself in the root directory.
-1. Add a "Git remote" that points to your Heroku app. The [Heroku tutorial for using Git](https://devcenter.heroku.com/articles/g\
-it) is helpful here.
+1. Add a "Git remote" that points to your Heroku app. The [Heroku tutorial for using Git](https://devcenter.heroku.com/articles/git) is helpful here.
 1. The above tutorial sets up the ID for your Heroku remote as `heroku`
 1. Run:
      ```
