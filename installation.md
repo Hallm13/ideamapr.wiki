@@ -1,6 +1,6 @@
 # Installation on Heroku
 
-The application deploys to any Heroku app that has Postgres and Redis resources attached to it. This tutorial assumes you have already created a Heroku app, and are comfortable using `git` and the Heroku toolbelt on a command-line (shell) interface.
+The application deploys to any Heroku app that has Postgres and Redis resources attached to it. This tutorial assumes you have already created a Heroku app, and are comfortable using `git` and the Heroku toolbelt ([installation for Mac OS](https://devcenter.heroku.com/articles/heroku-command-line)) on a command-line (shell) interface.
 
 ## AWS
 
