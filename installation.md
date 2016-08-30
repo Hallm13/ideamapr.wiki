@@ -32,6 +32,7 @@ The installation steps are:
   * **ADMIN_PASSWORD**:	this should be the password for	the admin user,	whose email is always `admin@ideamapr.com`
   * **CITY_NAME**: This is the name of the city that appears in the footer.
   * **GOOGLE_ANALYTICS_KEY**: the UA key from Google Analytics
+  * **GOOGLE_MAPS_API_KEY**: The API key your app uses to track requests for location completion on Ideas.
   * **PROD_AWS_AKI**: Access Key Identifier for your AWS user
   * **PROD_AWS_SAK**: Secret Access Key for your AWS user
   * **PROD_S3_BUCKET**: Bucket name to store uploaded images
