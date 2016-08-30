@@ -36,8 +36,8 @@ The installation steps are:
   * **PROD_S3_BUCKET**: Bucket name to store uploaded images
   * **RAILS_SECRET_KEY_BASE**: a 128 bit hex string
   * **S3_REGION**: The region of your AWS bucket.
-1. run
+1. Run
   ```
   heroku run rake db:seed:make_users
   ```
-  This will create the admin user. You should now be able to login via `https://yourappname.herokuapp.com/admins/sign_in`
+  This will create the admin user the first time you run it. On subsequent runs, it will update the admin password to whatever the value of `ADMIN_PASSWORD` is, in the above list. You should now be able to login via `https://yourappname.herokuapp.com/admins/sign_in`
