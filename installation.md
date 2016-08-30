@@ -14,7 +14,7 @@ The installation steps are:
 1. Add a "Git remote" that points to your Heroku app. The [Heroku tutorial for using Git](https://devcenter.heroku.com/articles/git) is helpful here.
    1. If you already have an app, named say `myappname`, on Heroku, then run this on the command line:
       ```
-      git remote add git@heroku.com:myappname.git
+      git remote add heroku git@heroku.com:myappname.git
       ```
 1. The above tutorial sets up the ID for your Heroku remote as `heroku`
 1. Run:
