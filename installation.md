@@ -30,12 +30,13 @@ The installation steps are:
    ```
 1. After this completes, you have to set up a number of "secrets" on Heroku via the admin dashboard. Go to your app in Heroku, go to _Settings_, and click on _Reveal Config Vars_. Enter values for the following keys (use the values from the	`ideamapr-prod`	app if you are unsure of any of these):
   * **ADMIN_PASSWORD**:	this should be the password for	the admin user,	whose email is always `admin@ideamapr.com`
+  * **CITY_NAME**: This is the name of the city that appears in the footer.
   * **GOOGLE_ANALYTICS_KEY**: the UA key from Google Analytics
   * **PROD_AWS_AKI**: Access Key Identifier for your AWS user
   * **PROD_AWS_SAK**: Secret Access Key for your AWS user
   * **PROD_S3_BUCKET**: Bucket name to store uploaded images
-  * **RAILS_SECRET_KEY_BASE**: a 128 bit hex string
   * **S3_REGION**: The region of your AWS bucket.
+  * **RAILS_SECRET_KEY_BASE**: a 128 bit hex string
 1. Run
   ```
   heroku run rake db:seed:make_users
