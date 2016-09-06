@@ -11,3 +11,6 @@ Note: if you are not logged in to Heroku, the above might throw an error, in whi
 
 * `heroku login`
 
+## Looking at existing Heroku remotes
+
+If you type in `git config -l`, it lists all the remote code locations, including the ones at Heroku. 
