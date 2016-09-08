@@ -16,6 +16,7 @@ The installation steps are:
       ```
       heroku git:remote -a myappname
       ```
+      Note that the above command is equivalent to the `git` would be `git remote add heroku git@heroku.com:myappname.git`
 1. The above tutorial sets up the ID for your Heroku remote as `heroku`. If you haven't already, login to Heroku:
    ```
    heroku login
