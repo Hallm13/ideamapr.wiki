@@ -21,7 +21,7 @@ Assume you have created the app on Heroku (with the required resources and confi
 
 Then you would type in the following:
 
-* `git remote add ideamapr-newcity git@heroku.com:ideamapr-newcity.git`
+* `git remote add ideamapr-newcity https://git.heroku.com/ideamapr-newcity.git`
 * `git push ideamapr-newcity`
 
 This creates a new "remote label" that's pointing to the app called `ideamapr-newcity`. Note that the name of the app on Heroku **doesn't** have to be the same as its label within your Git setup. But it just makes things easier to keep them the same.
