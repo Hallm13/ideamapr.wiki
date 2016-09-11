@@ -32,6 +32,7 @@ The installation steps are:
 1. After this completes, you have to set up a number of "secrets" on Heroku via the admin dashboard. Go to your app in Heroku, go to _Settings_, and click on _Reveal Config Vars_. Enter values for the following keys (use the values from the	`ideamapr-prod`	app if you are unsure of any of these):
   * **ADMIN_PASSWORD**:	this should be the password for	the admin user,	whose email is always `admin@ideamapr.com`
   * **CITY_NAME**: This is the name of the city that appears in the footer.
+  * **CITY_SITE_LINK**:	This is	the link used in the footer where the city's name is shown.
   * **GOOGLE_ANALYTICS_KEY**: the UA key from Google Analytics
   * **GOOGLE_MAPS_API_KEY**: The API key your app uses to track requests for location completion on Ideas.
   * **PROD_AWS_AKI**: Access Key Identifier for your AWS user
