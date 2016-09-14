@@ -23,7 +23,12 @@ Then you would type in the following:
 
 * `git remote add ideamapr-newcity https://git.heroku.com/ideamapr-newcity.git`
 * `git push ideamapr-newcity`
+
+If you have been notified that this new version contains database schema modifications, you also need to run this command:
+
 * `heroku run rake db:migrate -a ideamapr-newcity`
+
+On occasion, Heroku appears to not realize that the database schema has changed and needs the app dyno to be manually restarted. Go to the Heroku dashboard for your app, go to the Resources tab, and using the pencil icon for the "web dyno," turn it off and then turn it back on.
 
 This creates a new "remote label" that's pointing to the app called `ideamapr-newcity`. Note that the name of the app on Heroku **doesn't** have to be the same as its label within your Git setup. But it just makes things easier to keep them the same.
 
